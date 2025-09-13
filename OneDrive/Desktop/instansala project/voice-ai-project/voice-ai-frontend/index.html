@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice AI - Text to Speech</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Voice AI</div>
+    <div class="nav-buttons">
+      <button class="btn">Login</button>
+      <button class="btn btn-primary">Sign Up</button>
+    </div>
+  </nav>
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('tts')">Text to Speech</button>
+    <button class="tab" onclick="showTab('voice-cloning')">Voice Cloning</button>
+    <button class="tab" onclick="showTab('projects')">Projects</button>
+    <button class="tab" onclick="showTab('history')">History</button>
+  </div>
+
+  <!-- Tab Contents -->
+  <div class="tab-content" id="tts">
+    <h2>Text to Speech</h2>
+    <textarea placeholder="Type your text here..."></textarea>
+    <div class="controls">
+      <select id="language">
+        <option value="en">English</option>
+        <option value="ar">Arabic</option>
+      </select>
+      <button onclick="playAudio()">▶ Play</button>
+      <button onclick="downloadAudio()">⬇ Download</button>
+    </div>
+  </div>
+
+  <div class="tab-content hidden" id="voice-cloning">
+    <h2>Voice Cloning</h2>
+    <p>(Empty for now)</p>
+  </div>
+
+  <div class="tab-content hidden" id="projects">
+    <h2>Projects</h2>
+    <p>(Empty for now)</p>
+  </div>
+
+  <div class="tab-content hidden" id="history">
+    <h2>History</h2>
+    <p>(Empty for now)</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
